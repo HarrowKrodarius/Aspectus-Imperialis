@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>GrimWorld 40,000 - Aspectus Imperialis</name>
-  <author>Clashgore, Alite, DogDough, Gerrymon, Sandwish, Razzberry</author>
+  <author>HarrowKrodarius, Clashgore, Alite, DogDough, Gerrymon, Sandwish, Razzberry</author>
   <packageId>Grimworld.AspectusImperialis</packageId>
   <modIconPath IgnoreIfNoMatchingField="True">UI/Icons/AspectusImperialisModIcon</modIconPath>
   <supportedVersions>
-    <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
   <loadAfter>
     <li>grimworld.core</li>

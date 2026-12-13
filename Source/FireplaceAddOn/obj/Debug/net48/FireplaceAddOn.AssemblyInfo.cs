@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FireplaceAddOn")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3e75766962845e61c521cbb61d01371e08b8d15f")]
 [assembly: System.Reflection.AssemblyProductAttribute("FireplaceAddOn")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FireplaceAddOn")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

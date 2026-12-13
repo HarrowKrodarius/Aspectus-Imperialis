@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<ThingDef Abstract="True" Name="GW_IF_Hearth" ParentName="BuildingBase">
+		<designationCategory>GW_IF_Furniture</designationCategory>
+		<graphicData>
+			<texPath>Furniture/Hearth/Hearth</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>(4,3)</drawSize>
+			<drawOffset>(0,0.009,0)</drawOffset>
+		</graphicData>
+		<staticSunShadowHeight>0.3</staticSunShadowHeight>
+		<stuffCategories>
+			<li>Metallic</li>
+			<li>Stony</li>
+		</stuffCategories>
+
+		<costStuffCount>60</costStuffCount>
+		<altitudeLayer>Building</altitudeLayer>
+		<fillPercent>0.5</fillPercent>
+		<useHitPoints>True</useHitPoints>
+		<tickerType>Normal</tickerType>
+		<drawerType>RealtimeOnly</drawerType>
+        <defaultPlacingRot>South</defaultPlacingRot>
+	
+		<statBases>
+			<WorkToBuild>2000</WorkToBuild>
+			<MaxHitPoints>180</MaxHitPoints>
+			<Flammability>1.0</Flammability>
+			<WorkTableWorkSpeedFactor>0.5</WorkTableWorkSpeedFactor>
+			<Beauty>5</Beauty>
+			<StyleDominance MayRequire="Ludeon.RimWorld.Ideology">8</StyleDominance>
+		</statBases>
+		<size>(2,1)</size>
+		<passability>PassThroughOnly</passability>
+		<pathCost>70</pathCost>
+		<constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+		<surfaceType>Item</surfaceType>
+		<comps>
+			<li>
+				<compClass>CompGatherSpot</compClass>
+			</li>
+			<li Class="CompProperties_Glower">
+				<glowRadius>10</glowRadius>
+				<glowColor>(252,187,113,0)</glowColor>
+			</li>
+			<li Class="CompProperties_Refuelable">
+				<fuelConsumptionRate>10.0</fuelConsumptionRate>
+				<fuelCapacity>50.0</fuelCapacity>
+				<fuelFilter>
+					<thingDefs>
+						<li>WoodLog</li>
+					</thingDefs>
+				</fuelFilter>
+				<showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+			</li>
+			<li Class="CompProperties_HeatPusher">
+				<compClass>CompHeatPusherPowered</compClass>
+				<heatPerSecond>32</heatPerSecond>
+				<heatPushMaxTemperature>21</heatPushMaxTemperature>
+			</li>
+			<!-- <li Class="CompProperties_FireOverlaySouth"> -->
+				<!-- <fireSize>0.8</fireSize> -->
+				<!-- <offset>(0,0,0.1)</offset> -->
+			<!-- </li> -->
+			<li Class="CompProperties_FireOverlay">
+				<fireSize>0.8</fireSize>
+				<offset>(0,0,0.1)</offset>
+				<offsetNorth>(0,-1,0)</offsetNorth>
+				<offsetEast>(0.3,-0.1,0)</offsetEast>
+				<offsetWest>(-0.3,-0.1,0)</offsetWest>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="GW_IF_Hearth">
+		<defName>GW_IF_Hearth</defName>
+		<label>hearth</label>
+		<description>A hearth. A source of light and heat for more well-to-do commoners. \n\nThe Imperium is advanced in many ways, yet regressive in others. Many a tech-priest has repaired a plasma gun by candlelight.</description>
+		<graphicData>
+			<texPath>Furniture/Hearth/Hearth</texPath>
+		</graphicData>
+		<researchPrerequisites>
+			<li>GW_IF_CommonStuff</li>
+		</researchPrerequisites>
+		<statBases>
+			<Beauty>5</Beauty>
+			<WorkToBuild>2000</WorkToBuild>
+		</statBases>
+	</ThingDef>
+
+	<ThingDef ParentName="GW_IF_Hearth">
+		<defName>GW_IF_RoyalHearth</defName>
+		<label>royal hearth</label>
+		<description>An ornate hearth. Warms the cold hearts of Imperial nobility. \n\nIt is only natural for the worst of the Imperium's nobles to fall into heretical cults. With so much wealth and power, their minds wander to exotic tastes.</description>
+		<graphicData>
+			<texPath>Furniture/Hearth/RoyalHearth</texPath>
+		</graphicData>
+		<researchPrerequisites>
+			<li>GW_IF_RoyalStuff</li>
+		</researchPrerequisites>
+		<costList>
+			<Gold>50</Gold>
+		</costList>
+		<statBases>
+			<Beauty>30</Beauty>
+			<WorkToBuild>10000</WorkToBuild>
+		</statBases>
+	</ThingDef>
+</Defs>
