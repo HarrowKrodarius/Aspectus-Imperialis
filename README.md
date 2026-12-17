@@ -51,7 +51,7 @@ introduce new furniture or gameplay balance changes.
 | Local compilation | Not required |
 | Repository organization | Complete |
 | Technical migration acceptance | Passed within documented scope |
-| Development integration | Pending staging integration |
+| Development integration | Technical acceptance and local staging complete; remote integration and redistribution review pending |
 | Workshop release | Pending collection release readiness |
 
 Historical RimWorld 1.6 files remain preserved but are not an
@@ -349,3 +349,5 @@ Public distribution remains subject to applicable permissions.
 **Preserve. Restore. Modernize. Expand.**
 
 *Unofficially continued by Harrow Krodarius.*
+
+For the most up-to-date information regarding migration progress, planned features, compatibility fixes, known issues and upcoming development, please consult the [GrimWorld Development Board](https://github.com/users/HarrowKrodarius/projects/2). The development board is the primary source for current development status across the GrimWorld collection.

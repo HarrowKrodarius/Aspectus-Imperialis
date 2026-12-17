@@ -1,0 +1,4 @@
+# Maintained documentation uses UTF-8/LF.
+/README.md text eol=lf
+/ROADMAP.md text eol=lf
+/.gitattributes text eol=lf
