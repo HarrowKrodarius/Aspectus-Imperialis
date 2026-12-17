@@ -1,15 +1,29 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <ModMetaData>
-  <name>GrimWorld 40,000 - Aspectus Imperialis</name>
-  <author>HarrowKrodarius, Clashgore, Alite, DogDough, Gerrymon, Sandwish, Razzberry</author>
+  <name>GrimWorld 40,000 - Aspectus Imperialis [Unofficial Continuation]</name>
+  <author>Harrow Krodarius &amp; Original GrimWorld Team</author>
   <packageId>Grimworld.AspectusImperialis</packageId>
+  <modVersion>1.0.0</modVersion>
   <modIconPath IgnoreIfNoMatchingField="True">UI/Icons/AspectusImperialisModIcon</modIconPath>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
   <loadAfter>
-    <li>grimworld.core</li>
+    <li>Grimworld.Framework</li>
+    <li>Grimworld.Core</li>
   </loadAfter>
-
   <description>"The Imperium! How mighty its aspect! How far-reaching its boundaries! As one world dies, ten more are brought into the fold. Fear us, for we count the lives of planets, not men!"</description>
+  <url>https://github.com/HarrowKrodarius/Aspectus-Imperialis</url>
+  <modDependencies>
+    <li>
+      <packageId>Grimworld.Framework</packageId>
+      <displayName>GrimWorld 40,000 - Framework [Unofficial Continuation]</displayName>
+      <downloadUrl>https://github.com/HarrowKrodarius/GrimWorld-Framework</downloadUrl>
+    </li>
+    <li>
+      <packageId>Grimworld.Core</packageId>
+      <displayName>GrimWorld 40,000 - Core Imperialis [Unofficial Continuation]</displayName>
+      <downloadUrl>https://github.com/HarrowKrodarius/Core-Imperialis</downloadUrl>
+    </li>
+  </modDependencies>
 </ModMetaData>
