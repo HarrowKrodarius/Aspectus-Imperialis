@@ -1,5 +1,7 @@
 # GrimWorld 40,000 - Aspectus Imperialis [Unofficial Continuation]
 
+For the most up-to-date information regarding migration progress, planned features, compatibility fixes, known issues and upcoming development, please consult the [GrimWorld Development Board](https://github.com/users/HarrowKrodarius/projects/2). The development board is the primary source for current development status across the GrimWorld collection.
+
 ![GrimWorld Aspectus Imperialis](About/Preview.png)
 
 ![RimWorld](https://img.shields.io/badge/RimWorld-1.7-orange)
@@ -16,13 +18,6 @@ lighting and structures for the GrimWorld 40,000 collection.
 This independently maintained unofficial continuation by
 Harrow Krodarius preserves and restores the work of the
 Original GrimWorld Team for RimWorld 1.7.
-
-For the most up-to-date information regarding migration progress,
-planned features, compatibility fixes, known issues and upcoming
-development, please consult the
-[GrimWorld Development Board](https://github.com/users/HarrowKrodarius/projects/2).
-The development board is the primary source for current
-development status across the GrimWorld collection.
 
 ## Content
 
@@ -313,14 +308,11 @@ assets, historical assemblies or underlying intellectual property.
 
 ## AI-Assisted Development
 
-AI tools, including ChatGPT, assist with investigation, debugging,
-implementation, documentation and testing.
+AI-assisted tools are used during development, including code analysis, troubleshooting, implementation assistance, documentation and testing.
 
-The maintainer reviews changes and remains responsible for
-development decisions, validation and published releases.
+All changes remain subject to maintainer review and appropriate validation. The maintainer remains responsible for development decisions and published releases.
 
-AI assistance does not alter original contributor ownership
-or attribution.
+AI assistance does not alter the ownership or attribution of original contributions.
 
 ## Project Links
 
@@ -349,5 +341,3 @@ Public distribution remains subject to applicable permissions.
 **Preserve. Restore. Modernize. Expand.**
 
 *Unofficially continued by Harrow Krodarius.*
-
-For the most up-to-date information regarding migration progress, planned features, compatibility fixes, known issues and upcoming development, please consult the [GrimWorld Development Board](https://github.com/users/HarrowKrodarius/projects/2). The development board is the primary source for current development status across the GrimWorld collection.
