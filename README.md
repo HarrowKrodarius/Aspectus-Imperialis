@@ -51,7 +51,7 @@ introduce new furniture or gameplay balance changes.
 | Local compilation | Not required |
 | Repository organization | Complete |
 | Technical migration acceptance | Passed within documented scope |
-| Development integration | Technical acceptance and local staging complete; remote integration and redistribution review pending |
+| Development integration | Technical acceptance and remote staging integration complete; release permissions remain under maintainer responsibility |
 | Workshop release | Pending collection release readiness |
 
 Historical RimWorld 1.6 files remain preserved but are not an
