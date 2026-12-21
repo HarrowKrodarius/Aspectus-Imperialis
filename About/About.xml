@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>GrimWorld 40,000 - Aspectus Imperialis [Unofficial Continuation]</name>
   <author>Harrow Krodarius &amp; Original GrimWorld Team</author>
@@ -8,11 +8,6 @@
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
-  <loadAfter>
-    <li>Grimworld.Framework</li>
-    <li>Grimworld.Core</li>
-  </loadAfter>
-  <description>"The Imperium! How mighty its aspect! How far-reaching its boundaries! As one world dies, ten more are brought into the fold. Fear us, for we count the lives of planets, not men!"</description>
   <url>https://github.com/HarrowKrodarius/Aspectus-Imperialis</url>
   <modDependencies>
     <li>
@@ -26,4 +21,21 @@
       <downloadUrl>https://github.com/HarrowKrodarius/Core-Imperialis</downloadUrl>
     </li>
   </modDependencies>
+  <loadAfter>
+    <li>Ludeon.RimWorld</li>
+    <li>Grimworld.Framework</li>
+    <li>Grimworld.Core</li>
+  </loadAfter>
+  <description>
+Unofficial continuation of GrimWorld 40,000 - Aspectus Imperialis.
+
+Maintained by Harrow Krodarius, based on the work of the Original GrimWorld Team.
+
+This continuation targets RimWorld 1.7 and requires the maintained GrimWorld Framework and Core Imperialis modules. Royalty content loads only when Royalty is active.
+
+The original structures, furniture, decorations and artwork are preserved. Compatibility corrections and shared system maintenance are performed as part of the GrimWorld collection restoration.
+
+Original description:
+"The Imperium! How mighty its aspect! How far-reaching its boundaries! As one world dies, ten more are brought into the fold. Fear us, for we count the lives of planets, not men!"
+  </description>
 </ModMetaData>
