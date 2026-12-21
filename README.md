@@ -47,7 +47,7 @@ introduce new furniture or gameplay balance changes.
 | Repository organization | Complete |
 | Technical migration acceptance | Passed within documented scope |
 | Development integration | Technical acceptance and remote staging integration complete; release permissions remain under maintainer responsibility |
-| Workshop release | Pending collection release readiness |
+| Workshop release | In preparation (Phase 02) |
 
 Historical RimWorld 1.6 files remain preserved but are not an
 actively maintained or newly validated game version.
@@ -95,14 +95,10 @@ Back up existing saves before changing installed mod versions.
 
 ### Steam Workshop
 
-The original Workshop publication identifier has been removed
-from the continuation's active metadata.
-
-No new continuation Workshop publication is announced here.
-
-The initial collection-wide release belongs to Phase 02 and
-remains subject to collection acceptance and applicable
-redistribution permissions.
+The first Workshop release of the collection is in preparation
+(Phase 02). Until it is announced here, there is no Workshop
+version of this continuation. See [CHANGELOG.md](CHANGELOG.md)
+for what is in version 1.0.0.
 
 ## RimWorld 1.7 Migration
 
@@ -167,6 +163,7 @@ Existing definition identifiers and texture paths remain unchanged.
     |   `-- Patches/
     |-- LoadFolders.xml
     |-- BUILDING.md
+    |-- CHANGELOG.md
     |-- LICENSE
     |-- NOTICE.md
     |-- README.md
@@ -250,27 +247,11 @@ profiles and scenarios.
 
 ## Known Limitations
 
-The following areas remain outside the completed migration scope:
+- Saves made with the original 1.6 versions should load. Keep a backup before you switch.
+- Playing without Royalty, Ideology rituals and styles, and heavy gates on Odyssey gravships
+  were not separately tested.
 
-- Complete Base Game and official DLC compatibility matrix.
-- Dedicated Royalty-disabled gameplay investigation.
-- Throne class and inherited meditation configuration review.
-- Ideology ritual and style integration review.
-- Odyssey gravship and vacuum behavior for heavy gates.
-- Broader third-party mod compatibility.
-- Historical save compatibility outside the tested colony.
-- Manual native gameplay log collection.
-- Final collection-wide redistribution and release review.
-
-All seven inspected Core and Aspectus door definitions inherit
-native DoorBase vacuum exchange configuration. The two Aspectus
-gates explicitly declare airtightness.
-
-This establishes XML configuration evidence, not complete
-gravship or vacuum gameplay acceptance.
-
-The collection-wide compatibility audit must be completed
-before Phase 02.
+Report problems on the [issue page](https://github.com/HarrowKrodarius/Aspectus-Imperialis/issues).
 
 ## Development
 
